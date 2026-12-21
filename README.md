@@ -1,2 +1,112 @@
-# REE-Grupo-A
-Sistema de predicción de demanda eléctrica mediante inteligencia artificial. Proyecto de Ingeniería de Software - Grupo A.
+\# REE - Sistema de predicción de demanda eléctrica
+
+
+
+Proyecto desarrollado por el Grupo A para la asignatura
+
+de Ingeniería de Software del Grado en Inteligencia Artificial.
+
+
+
+\## Descripción
+
+
+
+El proyecto tiene como objetivo desarrollar una aplicación
+
+que permita analizar, visualizar y predecir la demanda
+
+eléctrica mediante modelos de aprendizaje automático.
+
+
+
+\## Funcionalidades previstas
+
+
+
+\- Carga y validación de archivos CSV.
+
+\- Preparación y tratamiento de datos.
+
+\- Predicción mediante regresión lineal.
+
+\- Evaluación de modelos predictivos.
+
+\- Guardado y carga de modelos.
+
+\- Visualización gráfica de la demanda eléctrica.
+
+
+
+\## Estructura del repositorio
+
+
+
+\- `src/`: código fuente de la aplicación.
+
+\- `tests/`: pruebas del software.
+
+\- `docs/`: documentación técnica.
+
+\- `.github/workflows/`: flujos de integración continua.
+
+\- `requirements.txt`: dependencias del proyecto.
+
+
+
+\## Instalación
+
+
+
+Clonar el repositorio:
+
+
+
+```bash
+
+git clone https://github.com/olallaap/REE-Grupo-A.git
+
+cd REE-Grupo-A
+
+```
+
+
+
+Crear un entorno virtual e instalar las dependencias:
+
+
+
+```bash
+
+python -m venv .venv
+
+```
+
+
+
+En Windows:
+
+
+
+```powershell
+
+.\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt
+
+```
+
+
+
+\## Equipo de desarrollo
+
+
+
+\- Olalla Pérez Barrientos
+
+\- Antía Pita Mariño
+
+\- Emanuelly Vitória Santos Ribeiro De Carvalho
+
+\- Gabriel Vitor Lopes Gonçalves
+
+\- Vionta Silva Domínguez
+
