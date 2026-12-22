@@ -118,6 +118,30 @@ En Windows, también se pueden ejecutar sin activar el entorno:
 .\.venv\Scripts\python.exe -m pytest tests/
 ```
 
+## Visualización gráfica y verificación de la aplicación
+
+Para iniciar la interfaz gráfica del proyecto:
+
+```bash
+python -m src.app
+```
+
+Desde la aplicación se puede cargar un archivo CSV,
+visualizar la demanda real, programada y prevista,
+y consultar las desviaciones de la demanda.
+
+Para ejecutar las pruebas específicas de visualización:
+
+```bash
+python -m pytest tests/test_plots.py -v
+```
+
+Para realizar las pruebas de regresión y comprobar
+la cobertura del código:
+
+```bash
+python -m pytest tests/ --cov=src --cov-report=term-missing
+```
 
 
 \## Equipo de desarrollo
