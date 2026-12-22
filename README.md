@@ -93,6 +93,30 @@ En Windows:
 .\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt
 
 ```
+## Integración continua
+
+El proyecto utiliza GitHub Actions para ejecutar automáticamente
+las pruebas del software mediante Pytest.
+
+Los workflows de integración continua se encuentran en la carpeta
+`.github/workflows/` y permiten comprobar el funcionamiento del
+código y detectar errores al incorporar nuevos cambios mediante
+push y Pull Requests.
+
+## Ejecución de pruebas en local
+
+Para ejecutar las pruebas automatizadas con el entorno virtual
+activado:
+
+```bash
+python -m pytest tests/
+```
+
+En Windows, también se pueden ejecutar sin activar el entorno:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests/
+```
 
 
 
